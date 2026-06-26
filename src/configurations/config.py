@@ -32,13 +32,13 @@ class config_manager:
         return client_id,auth_code
     
     def json_file_path():
-        yaml_file=read_yaml(CONFIG_FILE_PATH_2)
+        yaml_file=read_yaml(CONFIG_FILE_PATH)
         json_path=yaml_file["data_saving"]["json_file_path"]
 
 
         return json_path
     def data_loading_config():
-        yaml_file=read_yaml(CONFIG_FILE_PATH_2)
+        yaml_file=read_yaml(CONFIG_FILE_PATH)
         symbol_list=yaml_file['data_loading_configs']['symbol_list']
 
         logger.info("symbol list retrieved successful")
@@ -46,7 +46,7 @@ class config_manager:
         return symbol_list
     
     def csv_file_path():
-        yaml_file=read_yaml(CONFIG_FILE_PATH_2)
+        yaml_file=read_yaml(CONFIG_FILE_PATH)
         csv_path=yaml_file["data_saving"]["csv_path"]
 
 
